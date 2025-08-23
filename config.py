@@ -62,6 +62,10 @@ class SweepConfig:
     output_dir: Path = Path(os.getenv("SWEEP_OUTPUT_DIR", "./diarization_sweep_results"))
     max_files: int = int(os.getenv("SWEEP_MAX_FILES", "10"))
     audio_glob: str = os.getenv("SWEEP_AUDIO_GLOB", "**/*.{wav,flac,mp3,m4a,ogg}")
+    max_combinations: int = int(os.getenv("SWEEP_MAX_COMBINATIONS", "50"))
+    clustering_thresholds: str = os.getenv("SWEEP_CLUSTERING_THRESHOLDS", "0.5,0.6,0.65,0.7,0.75,0.8,0.85")
+    min_speakers_range: str = os.getenv("SWEEP_MIN_SPEAKERS", "2,3")
+    max_speakers_range: str = os.getenv("SWEEP_MAX_SPEAKERS", "6,8,10")
 
 
 @dataclass

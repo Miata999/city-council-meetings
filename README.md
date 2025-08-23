@@ -47,7 +47,15 @@ A comprehensive pipeline for transcribing city council meeting videos using loca
    python transcription_pipeline.py --video path/to/video.mp4 --output ./results
    ```
 
+2. **Run complete video pipeline with diarization sweep**:
+   ```bash
+   python video_pipeline_sweep.py --data-dir ./data --output-dir ./pipeline_results
+   ```
 
+3. **Run diarization parameter sweep on audio files**:
+   ```bash
+   python diarization_parameter_sweep.py --audio-files audio1.wav audio2.flac --output-dir ./sweep_results
+   ```
 
 ## Project Structure
 
@@ -59,6 +67,8 @@ A comprehensive pipeline for transcribing city council meeting videos using loca
 ├── transcript_alignment.py       # Combine transcription and speakers
 ├── audio_extraction.py           # Audio extraction utilities
 
+├── diarization_parameter_sweep.py # Parameter sweep testing for diarization
+├── video_pipeline_sweep.py       # Complete video pipeline with parameter sweep
 ├── final_pipeline_test.py        # Comprehensive pipeline testing
 ├── transcribe_video.py           # Legacy Groq transcription (deprecated)
 ├── requirements.txt              # Python dependencies
@@ -83,7 +93,9 @@ A comprehensive pipeline for transcribing city council meeting videos using loca
 
 - **`config.py`**: Centralized configuration management that loads all parameters from environment variables (.env file). Handles device auto-detection and dtype optimization for different platforms.
 
+- **`diarization_parameter_sweep.py`**: Automated parameter sweep testing for pyannote diarization. Tests combinations of clustering thresholds, speaker counts, and segmentation parameters to find optimal settings.
 
+- **`video_pipeline_sweep.py`**: Complete video processing pipeline that combines transcription, diarization sweep, and alignment. Processes videos from data directory with multiple diarization parameters and generates comprehensive reports.
 
 - **`final_pipeline_test.py`**: Comprehensive testing framework for the complete pipeline. Tests transcription accuracy, speaker detection, alignment quality, and performance metrics.
 
@@ -145,6 +157,10 @@ TEST_DATA_DIR=./test_data
 SWEEP_OUTPUT_DIR=./diarization_sweep_results
 SWEEP_MAX_FILES=10
 SWEEP_AUDIO_GLOB=**/*.{wav,flac,mp3,m4a,ogg}
+SWEEP_MAX_COMBINATIONS=50
+SWEEP_CLUSTERING_THRESHOLDS=0.5,0.6,0.65,0.7,0.75,0.8,0.85
+SWEEP_MIN_SPEAKERS=2,3
+SWEEP_MAX_SPEAKERS=6,8,10
 ```
 
 - Device auto-detection: CUDA if available, then Apple `mps`, otherwise CPU.
