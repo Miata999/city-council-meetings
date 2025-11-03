@@ -1,0 +1,30 @@
+{
+  "timestamp": "2025-11-02T16:02:17.587079",
+  "total_time_seconds": 217.045119,
+  "results": [
+    {
+      "video": "data_videos/vod(1).mp4",
+      "audio": "data_audio/extracted/vod(1).wav",
+      "success": false,
+      "error": "Transcription failed: Transcription failed after all retries"
+    },
+    {
+      "video": "data_videos/vod(2).mp4",
+      "audio": "data_audio/extracted/vod(2).wav",
+      "success": false,
+      "error": "Transcription failed: Transcription failed after all retries"
+    },
+    {
+      "video": "data_videos/vod(3).mp4",
+      "audio": "data_audio/extracted/vod(3).wav",
+      "success": false,
+      "error": "Transcription failed: Transcription failed after all retries"
+    },
+    {
+      "video": "data_videos/vod.mp4",
+      "audio": "data_audio/extracted/vod.wav",
+      "success": false,
+      "error": "Transcription failed: Transcription failed after all retries"
+    }
+  ]
+}

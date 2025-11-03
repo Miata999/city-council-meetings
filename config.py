@@ -70,10 +70,20 @@ class SweepConfig:
 
 @dataclass
 class Config:
-    whisper: WhisperConfig = WhisperConfig()
-    diarization: DiarizationConfig = DiarizationConfig()
-    system: SystemConfig = SystemConfig()
-    sweep: SweepConfig = SweepConfig()
+    whisper: WhisperConfig = None
+    diarization: DiarizationConfig = None
+    system: SystemConfig = None
+    sweep: SweepConfig = None
+
+    def __post_init__(self):
+        if self.whisper is None:
+            self.whisper = WhisperConfig()
+        if self.diarization is None:
+            self.diarization = DiarizationConfig()
+        if self.system is None:
+            self.system = SystemConfig()
+        if self.sweep is None:
+            self.sweep = SweepConfig()
 
 
 CONFIG = Config()

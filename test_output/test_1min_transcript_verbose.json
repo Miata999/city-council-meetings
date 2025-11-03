@@ -1,0 +1,911 @@
+{
+  "text": "Good evening, for calls the time is now 6 p.m. And I call the work session daughter. Will the city manager, please? Review tonight's work session agenda. Yes, we have just one item tonight and maybe let me start by welcome back after a Three-week council meeting break. It's nice to be back And tonight we're gonna be Again focusing on just one topic and that is our downtown parking services and system optimization Great is there there is are you ready to dive right in got to get back in this meeting rhythm? So we are looking forward to tonight's conversation About the downtown parking system as we all know downtown Fort Collins is a part of our community that we love and treasure and Parking is a really important component of that overall down",
+  "words": [
+    {
+      "word": " Good",
+      "start": 8.5,
+      "end": 8.96,
+      "probability": 0.45167118310928345
+    },
+    {
+      "word": " evening,",
+      "start": 8.96,
+      "end": 9.24,
+      "probability": 0.9925343990325928
+    },
+    {
+      "word": " for",
+      "start": 9.26,
+      "end": 9.5,
+      "probability": 0.16060523688793182
+    },
+    {
+      "word": " calls",
+      "start": 9.5,
+      "end": 9.8,
+      "probability": 0.3994542062282562
+    },
+    {
+      "word": " the",
+      "start": 9.8,
+      "end": 10.0,
+      "probability": 0.3032462000846863
+    },
+    {
+      "word": " time",
+      "start": 10.0,
+      "end": 10.2,
+      "probability": 0.9926635026931763
+    },
+    {
+      "word": " is",
+      "start": 10.2,
+      "end": 10.4,
+      "probability": 0.979780375957489
+    },
+    {
+      "word": " now",
+      "start": 10.4,
+      "end": 10.8,
+      "probability": 0.9969026446342468
+    },
+    {
+      "word": " 6",
+      "start": 10.8,
+      "end": 11.18,
+      "probability": 0.7952595949172974
+    },
+    {
+      "word": " p",
+      "start": 11.18,
+      "end": 11.36,
+      "probability": 0.7608105540275574
+    },
+    {
+      "word": ".m.",
+      "start": 11.36,
+      "end": 11.48,
+      "probability": 0.9994951486587524
+    },
+    {
+      "word": " And",
+      "start": 11.48,
+      "end": 11.66,
+      "probability": 0.8696382641792297
+    },
+    {
+      "word": " I",
+      "start": 11.66,
+      "end": 11.84,
+      "probability": 0.9965800642967224
+    },
+    {
+      "word": " call",
+      "start": 11.84,
+      "end": 11.92,
+      "probability": 0.9765855073928833
+    },
+    {
+      "word": " the",
+      "start": 11.92,
+      "end": 12.1,
+      "probability": 0.9950952529907227
+    },
+    {
+      "word": " work",
+      "start": 12.1,
+      "end": 12.26,
+      "probability": 0.9787755012512207
+    },
+    {
+      "word": " session",
+      "start": 12.26,
+      "end": 12.54,
+      "probability": 0.9881439805030823
+    },
+    {
+      "word": " daughter.",
+      "start": 12.54,
+      "end": 12.9,
+      "probability": 0.6564151644706726
+    },
+    {
+      "word": " Will",
+      "start": 13.34,
+      "end": 13.46,
+      "probability": 0.6559773087501526
+    },
+    {
+      "word": " the",
+      "start": 13.46,
+      "end": 13.64,
+      "probability": 0.9984111785888672
+    },
+    {
+      "word": " city",
+      "start": 13.64,
+      "end": 13.8,
+      "probability": 0.82640540599823
+    },
+    {
+      "word": " manager,",
+      "start": 13.8,
+      "end": 14.12,
+      "probability": 0.9938750863075256
+    },
+    {
+      "word": " please?",
+      "start": 14.24,
+      "end": 14.9,
+      "probability": 0.9987051486968994
+    },
+    {
+      "word": " Review",
+      "start": 15.32,
+      "end": 15.72,
+      "probability": 0.537492036819458
+    },
+    {
+      "word": " tonight's",
+      "start": 15.72,
+      "end": 16.12,
+      "probability": 0.991423100233078
+    },
+    {
+      "word": " work",
+      "start": 16.12,
+      "end": 16.22,
+      "probability": 0.9927365779876709
+    },
+    {
+      "word": " session",
+      "start": 16.22,
+      "end": 16.56,
+      "probability": 0.9841461777687073
+    },
+    {
+      "word": " agenda.",
+      "start": 16.56,
+      "end": 16.96,
+      "probability": 0.953973650932312
+    },
+    {
+      "word": " Yes,",
+      "start": 17.46,
+      "end": 17.66,
+      "probability": 0.9315349459648132
+    },
+    {
+      "word": " we",
+      "start": 17.66,
+      "end": 17.92,
+      "probability": 0.9984532594680786
+    },
+    {
+      "word": " have",
+      "start": 17.92,
+      "end": 18.18,
+      "probability": 0.9991347193717957
+    },
+    {
+      "word": " just",
+      "start": 18.18,
+      "end": 18.76,
+      "probability": 0.9955951571464539
+    },
+    {
+      "word": " one",
+      "start": 18.76,
+      "end": 19.44,
+      "probability": 0.9661905169487
+    },
+    {
+      "word": " item",
+      "start": 19.44,
+      "end": 19.76,
+      "probability": 0.9958282113075256
+    },
+    {
+      "word": " tonight",
+      "start": 19.76,
+      "end": 20.16,
+      "probability": 0.9980206489562988
+    },
+    {
+      "word": " and",
+      "start": 20.16,
+      "end": 20.74,
+      "probability": 0.6256421208381653
+    },
+    {
+      "word": " maybe",
+      "start": 20.74,
+      "end": 21.4,
+      "probability": 0.870663046836853
+    },
+    {
+      "word": " let",
+      "start": 21.4,
+      "end": 21.72,
+      "probability": 0.9413216710090637
+    },
+    {
+      "word": " me",
+      "start": 21.72,
+      "end": 21.86,
+      "probability": 0.9985663294792175
+    },
+    {
+      "word": " start",
+      "start": 21.86,
+      "end": 22.08,
+      "probability": 0.9973612427711487
+    },
+    {
+      "word": " by",
+      "start": 22.08,
+      "end": 22.34,
+      "probability": 0.9950174689292908
+    },
+    {
+      "word": " welcome",
+      "start": 22.34,
+      "end": 22.6,
+      "probability": 0.9604942202568054
+    },
+    {
+      "word": " back",
+      "start": 22.6,
+      "end": 22.94,
+      "probability": 0.9977204203605652
+    },
+    {
+      "word": " after",
+      "start": 22.94,
+      "end": 23.34,
+      "probability": 0.9634807705879211
+    },
+    {
+      "word": " a",
+      "start": 23.34,
+      "end": 24.04,
+      "probability": 0.9762678742408752
+    },
+    {
+      "word": " Three",
+      "start": 24.04,
+      "end": 24.18,
+      "probability": 0.05024521425366402
+    },
+    {
+      "word": "-week",
+      "start": 24.18,
+      "end": 24.4,
+      "probability": 0.917405754327774
+    },
+    {
+      "word": " council",
+      "start": 24.4,
+      "end": 24.78,
+      "probability": 0.8503209352493286
+    },
+    {
+      "word": " meeting",
+      "start": 24.78,
+      "end": 25.14,
+      "probability": 0.9988443851470947
+    },
+    {
+      "word": " break.",
+      "start": 25.14,
+      "end": 25.42,
+      "probability": 0.9933452606201172
+    },
+    {
+      "word": " It's",
+      "start": 25.44,
+      "end": 25.7,
+      "probability": 0.9996571838855743
+    },
+    {
+      "word": " nice",
+      "start": 25.7,
+      "end": 25.98,
+      "probability": 0.9996370077133179
+    },
+    {
+      "word": " to",
+      "start": 25.98,
+      "end": 26.16,
+      "probability": 0.9992905855178833
+    },
+    {
+      "word": " be",
+      "start": 26.16,
+      "end": 26.36,
+      "probability": 0.9998953342437744
+    },
+    {
+      "word": " back",
+      "start": 26.36,
+      "end": 26.64,
+      "probability": 0.9992307424545288
+    },
+    {
+      "word": " And",
+      "start": 27.68,
+      "end": 28.24,
+      "probability": 0.4719269871711731
+    },
+    {
+      "word": " tonight",
+      "start": 28.24,
+      "end": 28.46,
+      "probability": 0.9985363483428955
+    },
+    {
+      "word": " we're",
+      "start": 28.46,
+      "end": 28.68,
+      "probability": 0.9208318889141083
+    },
+    {
+      "word": " gonna",
+      "start": 28.68,
+      "end": 28.8,
+      "probability": 0.7129583358764648
+    },
+    {
+      "word": " be",
+      "start": 28.8,
+      "end": 29.14,
+      "probability": 0.9993607401847839
+    },
+    {
+      "word": " Again",
+      "start": 29.8,
+      "end": 30.34,
+      "probability": 0.7387571334838867
+    },
+    {
+      "word": " focusing",
+      "start": 30.34,
+      "end": 30.72,
+      "probability": 0.7949445843696594
+    },
+    {
+      "word": " on",
+      "start": 30.72,
+      "end": 30.9,
+      "probability": 0.998383641242981
+    },
+    {
+      "word": " just",
+      "start": 30.9,
+      "end": 31.12,
+      "probability": 0.998052716255188
+    },
+    {
+      "word": " one",
+      "start": 31.12,
+      "end": 31.32,
+      "probability": 0.999733030796051
+    },
+    {
+      "word": " topic",
+      "start": 31.32,
+      "end": 31.62,
+      "probability": 0.9962026476860046
+    },
+    {
+      "word": " and",
+      "start": 31.62,
+      "end": 31.84,
+      "probability": 0.8718819618225098
+    },
+    {
+      "word": " that",
+      "start": 31.84,
+      "end": 32.02,
+      "probability": 0.9996792078018188
+    },
+    {
+      "word": " is",
+      "start": 32.02,
+      "end": 32.34,
+      "probability": 0.9998043179512024
+    },
+    {
+      "word": " our",
+      "start": 32.34,
+      "end": 32.6,
+      "probability": 0.9979540109634399
+    },
+    {
+      "word": " downtown",
+      "start": 32.6,
+      "end": 33.3,
+      "probability": 0.9905449151992798
+    },
+    {
+      "word": " parking",
+      "start": 33.3,
+      "end": 34.16,
+      "probability": 0.934273362159729
+    },
+    {
+      "word": " services",
+      "start": 34.16,
+      "end": 34.94,
+      "probability": 0.9018539190292358
+    },
+    {
+      "word": " and",
+      "start": 34.94,
+      "end": 35.38,
+      "probability": 0.9978138208389282
+    },
+    {
+      "word": " system",
+      "start": 35.38,
+      "end": 35.72,
+      "probability": 0.9960491061210632
+    },
+    {
+      "word": " optimization",
+      "start": 35.72,
+      "end": 36.42,
+      "probability": 0.9857601523399353
+    },
+    {
+      "word": " Great",
+      "start": 37.82,
+      "end": 38.82,
+      "probability": 0.08737148344516754
+    },
+    {
+      "word": " is",
+      "start": 38.82,
+      "end": 39.3,
+      "probability": 0.1966319978237152
+    },
+    {
+      "word": " there",
+      "start": 39.3,
+      "end": 39.46,
+      "probability": 0.903344988822937
+    },
+    {
+      "word": " there",
+      "start": 39.46,
+      "end": 39.9,
+      "probability": 0.16240227222442627
+    },
+    {
+      "word": " is",
+      "start": 39.9,
+      "end": 40.18,
+      "probability": 0.8975571990013123
+    },
+    {
+      "word": " are",
+      "start": 40.18,
+      "end": 40.36,
+      "probability": 0.7066069841384888
+    },
+    {
+      "word": " you",
+      "start": 40.36,
+      "end": 40.46,
+      "probability": 0.9919843077659607
+    },
+    {
+      "word": " ready",
+      "start": 40.46,
+      "end": 40.62,
+      "probability": 0.9959790706634521
+    },
+    {
+      "word": " to",
+      "start": 40.62,
+      "end": 40.88,
+      "probability": 0.9889780879020691
+    },
+    {
+      "word": " dive",
+      "start": 40.88,
+      "end": 41.0,
+      "probability": 0.9783598184585571
+    },
+    {
+      "word": " right",
+      "start": 41.0,
+      "end": 41.28,
+      "probability": 0.9901599287986755
+    },
+    {
+      "word": " in",
+      "start": 41.28,
+      "end": 41.82,
+      "probability": 0.9820630550384521
+    },
+    {
+      "word": " got",
+      "start": 41.82,
+      "end": 42.2,
+      "probability": 0.31017738580703735
+    },
+    {
+      "word": " to",
+      "start": 42.2,
+      "end": 42.32,
+      "probability": 0.9962122440338135
+    },
+    {
+      "word": " get",
+      "start": 42.32,
+      "end": 42.42,
+      "probability": 0.9986745119094849
+    },
+    {
+      "word": " back",
+      "start": 42.42,
+      "end": 42.62,
+      "probability": 0.9970408082008362
+    },
+    {
+      "word": " in",
+      "start": 42.62,
+      "end": 42.8,
+      "probability": 0.989162802696228
+    },
+    {
+      "word": " this",
+      "start": 42.8,
+      "end": 42.98,
+      "probability": 0.9901239275932312
+    },
+    {
+      "word": " meeting",
+      "start": 42.98,
+      "end": 43.24,
+      "probability": 0.9979944229125977
+    },
+    {
+      "word": " rhythm?",
+      "start": 43.24,
+      "end": 43.64,
+      "probability": 0.9706588983535767
+    },
+    {
+      "word": " So",
+      "start": 44.38,
+      "end": 44.94,
+      "probability": 0.829520583152771
+    },
+    {
+      "word": " we",
+      "start": 44.94,
+      "end": 45.26,
+      "probability": 0.9792850017547607
+    },
+    {
+      "word": " are",
+      "start": 45.26,
+      "end": 45.5,
+      "probability": 0.9991223216056824
+    },
+    {
+      "word": " looking",
+      "start": 45.5,
+      "end": 45.74,
+      "probability": 0.9984573125839233
+    },
+    {
+      "word": " forward",
+      "start": 45.74,
+      "end": 46.02,
+      "probability": 0.9987873435020447
+    },
+    {
+      "word": " to",
+      "start": 46.02,
+      "end": 46.26,
+      "probability": 0.9985646605491638
+    },
+    {
+      "word": " tonight's",
+      "start": 46.26,
+      "end": 46.76,
+      "probability": 0.9988491237163544
+    },
+    {
+      "word": " conversation",
+      "start": 46.76,
+      "end": 47.46,
+      "probability": 0.9976015686988831
+    },
+    {
+      "word": " About",
+      "start": 47.46,
+      "end": 48.5,
+      "probability": 0.3045473098754883
+    },
+    {
+      "word": " the",
+      "start": 48.5,
+      "end": 48.76,
+      "probability": 0.9995982050895691
+    },
+    {
+      "word": " downtown",
+      "start": 48.76,
+      "end": 49.04,
+      "probability": 0.9707636833190918
+    },
+    {
+      "word": " parking",
+      "start": 49.04,
+      "end": 49.44,
+      "probability": 0.9926000833511353
+    },
+    {
+      "word": " system",
+      "start": 49.44,
+      "end": 50.12,
+      "probability": 0.9987635612487793
+    },
+    {
+      "word": " as",
+      "start": 50.12,
+      "end": 51.24,
+      "probability": 0.5198752880096436
+    },
+    {
+      "word": " we",
+      "start": 51.24,
+      "end": 51.5,
+      "probability": 0.9423206448554993
+    },
+    {
+      "word": " all",
+      "start": 51.5,
+      "end": 51.78,
+      "probability": 0.9996727705001831
+    },
+    {
+      "word": " know",
+      "start": 51.78,
+      "end": 52.32,
+      "probability": 0.9988172650337219
+    },
+    {
+      "word": " downtown",
+      "start": 52.32,
+      "end": 52.76,
+      "probability": 0.8987279534339905
+    },
+    {
+      "word": " Fort",
+      "start": 52.76,
+      "end": 52.98,
+      "probability": 0.45689162611961365
+    },
+    {
+      "word": " Collins",
+      "start": 52.98,
+      "end": 53.26,
+      "probability": 0.9971743822097778
+    },
+    {
+      "word": " is",
+      "start": 53.26,
+      "end": 53.56,
+      "probability": 0.9700797200202942
+    },
+    {
+      "word": " a",
+      "start": 53.56,
+      "end": 54.0,
+      "probability": 0.9977315068244934
+    },
+    {
+      "word": " part",
+      "start": 54.0,
+      "end": 54.16,
+      "probability": 0.9908554553985596
+    },
+    {
+      "word": " of",
+      "start": 54.16,
+      "end": 54.36,
+      "probability": 0.998868465423584
+    },
+    {
+      "word": " our",
+      "start": 54.36,
+      "end": 54.56,
+      "probability": 0.9993705153465271
+    },
+    {
+      "word": " community",
+      "start": 54.56,
+      "end": 54.92,
+      "probability": 0.992294192314148
+    },
+    {
+      "word": " that",
+      "start": 54.92,
+      "end": 55.18,
+      "probability": 0.9944384098052979
+    },
+    {
+      "word": " we",
+      "start": 55.18,
+      "end": 55.48,
+      "probability": 0.9980873465538025
+    },
+    {
+      "word": " love",
+      "start": 55.48,
+      "end": 55.86,
+      "probability": 0.9965255856513977
+    },
+    {
+      "word": " and",
+      "start": 55.86,
+      "end": 56.24,
+      "probability": 0.9962601661682129
+    },
+    {
+      "word": " treasure",
+      "start": 56.24,
+      "end": 56.58,
+      "probability": 0.9665977358818054
+    },
+    {
+      "word": " and",
+      "start": 56.58,
+      "end": 56.86,
+      "probability": 0.6739135980606079
+    },
+    {
+      "word": " Parking",
+      "start": 57.44,
+      "end": 57.74,
+      "probability": 0.902646541595459
+    },
+    {
+      "word": " is",
+      "start": 57.74,
+      "end": 57.88,
+      "probability": 0.9971609115600586
+    },
+    {
+      "word": " a",
+      "start": 57.88,
+      "end": 58.0,
+      "probability": 0.9996755123138428
+    },
+    {
+      "word": " really",
+      "start": 58.0,
+      "end": 58.22,
+      "probability": 0.9997214674949646
+    },
+    {
+      "word": " important",
+      "start": 58.22,
+      "end": 58.56,
+      "probability": 0.9980497360229492
+    },
+    {
+      "word": " component",
+      "start": 58.56,
+      "end": 59.02,
+      "probability": 0.9992942810058594
+    },
+    {
+      "word": " of",
+      "start": 59.02,
+      "end": 59.26,
+      "probability": 0.9924087524414062
+    },
+    {
+      "word": " that",
+      "start": 59.26,
+      "end": 59.48,
+      "probability": 0.9995583891868591
+    },
+    {
+      "word": " overall",
+      "start": 59.48,
+      "end": 59.88,
+      "probability": 0.9657223224639893
+    },
+    {
+      "word": " down",
+      "start": 59.88,
+      "end": 59.96,
+      "probability": 0.6479529142379761
+    }
+  ],
+  "segments": [
+    {
+      "start": 8.5,
+      "end": 14.9,
+      "text": "Good evening, for calls the time is now 6 p.m. And I call the work session daughter. Will the city manager, please?",
+      "avg_logprob": -0.29580708187405425,
+      "no_speech_prob": 0.007088317070156336
+    },
+    {
+      "start": 15.32,
+      "end": 24.04,
+      "text": "Review tonight's work session agenda. Yes, we have just one item tonight and maybe let me start by welcome back after a",
+      "avg_logprob": -0.29580708187405425,
+      "no_speech_prob": 0.007088317070156336
+    },
+    {
+      "start": 24.04,
+      "end": 26.64,
+      "text": "Three-week council meeting break. It's nice to be back",
+      "avg_logprob": -0.29580708187405425,
+      "no_speech_prob": 0.007088317070156336
+    },
+    {
+      "start": 27.68,
+      "end": 29.14,
+      "text": "And tonight we're gonna be",
+      "avg_logprob": -0.29580708187405425,
+      "no_speech_prob": 0.007088317070156336
+    },
+    {
+      "start": 29.8,
+      "end": 36.42,
+      "text": "Again focusing on just one topic and that is our downtown parking services and system optimization",
+      "avg_logprob": -0.29580708187405425,
+      "no_speech_prob": 0.007088317070156336
+    },
+    {
+      "start": 37.82,
+      "end": 43.64,
+      "text": "Great is there there is are you ready to dive right in got to get back in this meeting rhythm?",
+      "avg_logprob": -0.26937751589637055,
+      "no_speech_prob": 0.0020621318835765123
+    },
+    {
+      "start": 44.38,
+      "end": 47.46,
+      "text": "So we are looking forward to tonight's conversation",
+      "avg_logprob": -0.26937751589637055,
+      "no_speech_prob": 0.0020621318835765123
+    },
+    {
+      "start": 47.46,
+      "end": 52.32,
+      "text": "About the downtown parking system as we all know",
+      "avg_logprob": -0.26937751589637055,
+      "no_speech_prob": 0.0020621318835765123
+    },
+    {
+      "start": 52.32,
+      "end": 56.86,
+      "text": "downtown Fort Collins is a part of our community that we love and treasure and",
+      "avg_logprob": -0.26937751589637055,
+      "no_speech_prob": 0.0020621318835765123
+    },
+    {
+      "start": 57.44,
+      "end": 59.96,
+      "text": "Parking is a really important component of that overall down",
+      "avg_logprob": -0.26937751589637055,
+      "no_speech_prob": 0.0020621318835765123
+    }
+  ],
+  "language": "en",
+  "language_probability": 1,
+  "duration": 60.0,
+  "processing_time": 25.911844730377197,
+  "real_time_factor": 0.43186407883961997,
+  "model": "medium"
+}

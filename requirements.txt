@@ -7,6 +7,8 @@ Jinja2==3.1.4
 yt-dlp
 python-dotenv
 tqdm
+groq
+faster-whisper>=1.0.0
 
 # Transcription and AI models
 torch>=2.0.0
@@ -26,6 +28,7 @@ pyannote.metrics
 librosa>=0.10.0
 soundfile>=0.12.0
 pydub>=0.25.0
+audioop-lts>=0.2.1  # For Python 3.13+ compatibility
 
 # System monitoring
 psutil>=5.9.0

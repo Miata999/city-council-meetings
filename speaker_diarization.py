@@ -65,10 +65,14 @@ class SpeakerDiarizationPipeline:
         self.overlap_duration = CONFIG.diarization.overlap_s
         
         # Get HF token from environment if not provided
+        from dotenv import load_dotenv
+        load_dotenv()  # Ensure .env is loaded
         from config import CONFIG as _CFG
-        self.hf_token = hf_token or _CFG.system.hf_token or os.getenv("HF_TOKEN")
+        self.hf_token = hf_token or os.getenv("HF_TOKEN") or _CFG.system.hf_token
         if not self.hf_token:
             logger.warning("No HF_TOKEN found. You may need to accept license terms for pyannote models.")
+        else:
+            logger.info(f"Using HF token: {self.hf_token[:10]}...")
         
     def get_memory_usage(self) -> float:
         """Get current memory usage in GB."""
@@ -100,7 +104,7 @@ class SpeakerDiarizationPipeline:
             if self.hf_token:
                 self.pipeline = Pipeline.from_pretrained(
                     self.model_name,
-                    use_auth_token=self.hf_token
+                    token=self.hf_token
                 )
             else:
                 self.pipeline = Pipeline.from_pretrained(self.model_name)
